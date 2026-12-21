@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-label="오늘 작업 프로세스: 개념 학습, 앱 구현, 문서화 세 갈래의 흐름">
+  <title>작업 프로세스 도식</title>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/>
+    </marker>
+    <marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffcc00"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="560" fill="#400090"/>
+
+  <g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+
+    <!-- 갈래 구분선 -->
+    <line x1="15" y1="165" x2="985" y2="165" stroke="#7d58c2" stroke-width="1"/>
+    <line x1="15" y1="345" x2="985" y2="345" stroke="#7d58c2" stroke-width="1"/>
+
+    <!-- 갈래 이름 -->
+    <g fill="#ffffff" font-size="16" font-weight="700">
+      <text x="20" y="100">개념 학습</text>
+      <text x="20" y="265">앱 구현</text>
+      <text x="20" y="430">문서화</text>
+    </g>
+    <g fill="#d6c8ee" font-size="11">
+      <text x="20" y="118">teacher 스킬</text>
+      <text x="20" y="283">1~6차 지시</text>
+      <text x="20" y="448">7~10차 지시</text>
+    </g>
+
+    <!-- 1. 개념 학습 -->
+    <g font-size="11">
+      <rect x="130" y="60" width="125" height="70" fill="#ffcc00"/>
+      <text x="192" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#1b1426">👤 개념 질문</text>
+      <text x="192" y="112" text-anchor="middle" fill="#1b1426">/teacher 로 호출</text>
+
+      <rect x="276" y="60" width="125" height="70" fill="#ffffff"/>
+      <text x="338" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#400090">🤖 쉬운 설명</text>
+      <text x="338" y="112" text-anchor="middle" fill="#1b1426">수사적 표현 배제</text>
+
+      <rect x="422" y="60" width="125" height="70" fill="#ffffff"/>
+      <text x="484" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#400090">🤖 용어 설명</text>
+      <text x="484" y="112" text-anchor="middle" fill="#1b1426">입문자 기준 선별</text>
+
+      <rect x="568" y="60" width="125" height="70" fill="#ffffff"/>
+      <text x="630" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#400090">🤖 노트 저장</text>
+      <text x="630" y="112" text-anchor="middle" fill="#1b1426">study/YYMMDD_주제</text>
+    </g>
+    <g stroke="#ffffff" stroke-width="2" marker-end="url(#ar)">
+      <line x1="257" y1="95" x2="272" y2="95"/>
+      <line x1="403" y1="95" x2="418" y2="95"/>
+      <line x1="549" y1="95" x2="564" y2="95"/>
+    </g>
+
+    <!-- 2. 앱 구현 -->
+    <g font-size="11">
+      <rect x="130" y="225" width="125" height="70" fill="#ffcc00"/>
+      <text x="192" y="255" text-anchor="middle" font-size="14" font-weight="700" fill="#1b1426">👤 기능 지시</text>
+      <text x="192" y="277" text-anchor="middle" fill="#1b1426">기능 단위·조건 명시</text>
+
+      <rect x="276" y="225" width="125" height="70" fill="#ffffff"/>
+      <text x="338" y="255" text-anchor="middle" font-size="14" font-weight="700" fill="#400090">🤖 계획·구현</text>
+      <text x="338" y="277" text-anchor="middle" fill="#1b1426">index.html 수정</text>
+
+      <rect x="422" y="225" width="125" height="70" fill="#ffffff"/>
+      <text x="484" y="255" text-anchor="middle" font-size="14" font-weight="700" fill="#400090">🤖 검증</text>
+      <text x="484" y="277" text-anchor="middle" fill="#1b1426">브라우저 테스트</text>
+
+      <rect x="568" y="225" width="125" height="70" fill="#ffffff"/>
+      <text x="630" y="255" text-anchor="middle" font-size="14" font-weight="700" fill="#400090">🤖 보고</text>
+      <text x="630" y="277" text-anchor="middle" fill="#1b1426">미확인 부분 명시</text>
+
+      <rect x="714" y="225" width="125" height="70" fill="#ffcc00"/>
+      <text x="776" y="255" text-anchor="middle" font-size="14" font-weight="700" fill="#1b1426">👤 화면 확인</text>
+      <text x="776" y="277" text-anchor="middle" fill="#1b1426">다음 지시·질문</text>
+
+      <rect x="860" y="225" width="125" height="70" fill="none" stroke="#d6c8ee" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <text x="922" y="255" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">검증 막히면 우회</text>
+      <text x="922" y="277" text-anchor="middle" fill="#d6c8ee">PowerShell 임시 서버</text>
+    </g>
+    <g stroke="#ffffff" stroke-width="2" marker-end="url(#ar)">
+      <line x1="257" y1="260" x2="272" y2="260"/>
+      <line x1="403" y1="260" x2="418" y2="260"/>
+      <line x1="549" y1="260" x2="564" y2="260"/>
+      <line x1="695" y1="260" x2="710" y2="260"/>
+    </g>
+    <!-- 반복 고리 -->
+    <path d="M776,223 L776,192 L192,192 L192,219" fill="none" stroke="#ffcc00" stroke-width="2.5" marker-end="url(#ay)"/>
+    <text x="484" y="214" text-anchor="middle" fill="#ffcc00" font-size="13" font-weight="700">결과 확인 후 다음 기능 지시 · 6회 반복</text>
+    <!-- 우회 경로 -->
+    <path d="M484,297 L484,318 L922,318 L922,301" fill="none" stroke="#d6c8ee" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#ar)"/>
+
+    <!-- 3. 문서화 -->
+    <g font-size="11">
+      <rect x="130" y="390" width="125" height="70" fill="#ffcc00"/>
+      <text x="192" y="420" text-anchor="middle" font-size="14" font-weight="700" fill="#1b1426">👤 정리 요청</text>
+      <text x="192" y="442" text-anchor="middle" fill="#1b1426">운용 방식 중심</text>
+
+      <rect x="276" y="390" width="125" height="70" fill="#ffffff"/>
+      <text x="338" y="420" text-anchor="middle" font-size="14" font-weight="700" fill="#400090">🤖 문서 작성</text>
+      <text x="338" y="442" text-anchor="middle" fill="#1b1426">HTML · md · SVG</text>
+
+      <rect x="422" y="390" width="125" height="70" fill="#ffcc00"/>
+      <text x="484" y="420" text-anchor="middle" font-size="14" font-weight="700" fill="#1b1426">👤 표현 수정</text>
+      <text x="484" y="442" text-anchor="middle" fill="#1b1426">부제·소제목·문장</text>
+
+      <rect x="568" y="390" width="125" height="70" fill="#ffffff"/>
+      <text x="630" y="420" text-anchor="middle" font-size="14" font-weight="700" fill="#400090">🤖 일괄 수정</text>
+      <text x="630" y="442" text-anchor="middle" fill="#1b1426">같은 표현 전체 반영</text>
+
+      <rect x="714" y="390" width="125" height="70" fill="#ffffff"/>
+      <text x="776" y="420" text-anchor="middle" font-size="14" font-weight="700" fill="#400090">🤖 지침화</text>
+      <text x="776" y="442" text-anchor="middle" fill="#1b1426">CLAUDE.md 저장</text>
+
+      <rect x="860" y="390" width="125" height="70" fill="#ffffff"/>
+      <text x="922" y="420" text-anchor="middle" font-size="14" font-weight="700" fill="#400090">🤖 스킬 전환</text>
+      <text x="922" y="442" text-anchor="middle" fill="#1b1426">class-note 스킬</text>
+    </g>
+    <g stroke="#ffffff" stroke-width="2" marker-end="url(#ar)">
+      <line x1="257" y1="425" x2="272" y2="425"/>
+      <line x1="403" y1="425" x2="418" y2="425"/>
+      <line x1="549" y1="425" x2="564" y2="425"/>
+      <line x1="695" y1="425" x2="710" y2="425"/>
+      <line x1="841" y1="425" x2="856" y2="425"/>
+    </g>
+    <!-- 수정 반복 고리 -->
+    <path d="M630,462 L630,482 L484,482 L484,466" fill="none" stroke="#ffcc00" stroke-width="2.5" marker-end="url(#ay)"/>
+    <text x="557" y="500" text-anchor="middle" fill="#ffcc00" font-size="12" font-weight="700">수정 요구 반복</text>
+
+    <!-- 범례 -->
+    <rect x="0" y="522" width="1000" height="38" fill="#f4f0fa"/>
+    <rect x="15" y="534" width="14" height="14" fill="#ffcc00" stroke="#1b1426" stroke-width="0.5"/>
+    <text x="36" y="546" fill="#1b1426" font-size="12">👤 사용자</text>
+    <rect x="120" y="534" width="14" height="14" fill="#ffffff" stroke="#1b1426" stroke-width="0.5"/>
+    <text x="141" y="546" fill="#1b1426" font-size="12">🤖 AI (Claude)</text>
+    <line x1="250" y1="541" x2="280" y2="541" stroke="#400090" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <text x="288" y="546" fill="#1b1426" font-size="12">필요할 때만 거친 단계</text>
+    <line x1="430" y1="541" x2="460" y2="541" stroke="#c99a00" stroke-width="2.5"/>
+    <text x="468" y="546" fill="#1b1426" font-size="12">반복 고리</text>
+  </g>
+</svg>
