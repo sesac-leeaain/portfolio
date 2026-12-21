@@ -1,6 +1,8 @@
 [과제] 오늘 수업 요약 - Git·GitHub 기초 및 버전 관리 · 2026.12.21
 
-# init부터 push·pull까지 Git·GitHub 명령어 정리
+# Git·GitHub 기초 및 협업
+
+init부터 push·pull까지 Git·GitHub 명령어 정리
 
 - **수업 목적:** 파일 변경 이력을 Git으로 기록하고 GitHub에 올려 백업·공유하는 기본 흐름 익히기
 - **결과물:** 로컬 실습 저장소 `git-practice`, GitHub 포트폴리오 저장소 `portfolio`
